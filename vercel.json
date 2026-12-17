@@ -1,4 +1,18 @@
 {
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "mpm-2.vercel.app" }],
+      "destination": "https://www.mpm-concept.fr/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "mpm-concept.fr" }],
+      "destination": "https://www.mpm-concept.fr/:path",
+      "permanent": true
+    }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
   "headers": [
     {

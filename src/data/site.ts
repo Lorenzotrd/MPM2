@@ -13,7 +13,7 @@ export const company = {
   zone: "Saint-Vincent-de-Tyrosse et tout le sud des Landes",
   /* URL publique du site. À remplacer par le nom de domaine définitif dès qu'il est acheté
      (le sitemap et les balises canonical / Open Graph en dépendent). */
-  siteUrl: "https://mpm-2.vercel.app",
+  siteUrl: "https://www.mpm-concept.fr",
 }
 
 /* Communes principales de la zone d'intervention. Servent au référencement local

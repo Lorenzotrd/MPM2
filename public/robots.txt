@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /mentions-legales
 
-Sitemap: https://mpm-2.vercel.app/sitemap.xml
+Sitemap: https://www.mpm-concept.fr/sitemap.xml
